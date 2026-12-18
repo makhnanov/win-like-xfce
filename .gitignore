@@ -1,0 +1,5 @@
+*.exe
+*.lnk
+.env
+*.key
+*.pem
